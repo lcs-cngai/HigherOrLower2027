@@ -1,27 +1,36 @@
-//
-//  BlocksView.swift
-//  HigherOrLower
-//
-//  The example we build together in class.
-//
-
 import SwiftUI
-
+ 
 struct BlocksView: View {
-
+ 
     // MARK: - Computed properties
-
+ 
     var body: some View {
         VStack {
-
-            // Build the screen here.
-            Text("Blocks")
-
+ 
+            HStack {
+                Text("Top Left")
+                Spacer()
+                Text("Top Right")
+            }
+            .border(Color.red)
+            
+            HStack {
+                
+            }
+            
+            Rectangle()
+                .fill(Color.teal)
+            
+            Rectangle()
+                .fill(Color.white)
+            
+            Rectangle()
+                .fill(Color.green)
         }
-        .frame(width: 400, height: 300)
+       
     }
 }
-
+ 
 #Preview {
     BlocksView()
 }
